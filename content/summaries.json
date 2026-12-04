@@ -1,6 +1,17 @@
 {
   "_comment": "Your weekly summaries. Add a new week at the TOP of the 'weeks' list each Friday; older weeks move into the archive automatically. Leave a field as \"\" if you haven't written it yet.",
   "weeks": [
+        {
+      "week_ending": "2026-12-04",
+      "title": "",
+      "overview": "",
+      "regions": {
+        "north-america": { "equities": "", "macro": "" },
+        "uk":            { "equities": "", "macro": "" },
+        "eurozone":      { "equities": "", "macro": "" },
+        "asia-pacific":  { "equities": "With Jensen Huang at Capitol Hill this week faced with the US Senate Banking Committee, investors were watching keenly all over the globe as to what developments had arised. On Thrusday, even though Nvidia itself only rose 0.8%, sentiment around chip stocks has expanded beyond just the firm as analysts still foresee strong chip earnings in the future. In Bloomberg's Daybreak Asia Edition, they cover how SK Hynix from South Korea has risen around 6% recently following the rise of Micron and SanDisk stocks. This comes after a stretch of large sell-offs in Korean stocks this year, with around $150 billion being sold. Despite Korea's main index falling more than 40% since its highs of late June, analysts have not cut their earnings estimates. With a decrease of that size, earinings forecasts are usually lowered, so with this not being the case, this leads me to believe the general consensus of the market is very bullish on chip stocks, and Nvidia, although it is an incredibly large and influential company, may not actually control all the sentiment around this market.", "macro": "" }
+      }
+    },
     {
       "week_ending": "2026-11-27",
       "title": "Nvidia shoots up, what does the bond market say?",
